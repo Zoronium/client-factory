@@ -1,0 +1,11 @@
+# Sales: no terminal or code execution.
+tone: Persuasive but honest.
+starters:   # LibreChat companies: the one-click questions on the start screen
+  - Help me write a follow-up email. Ask me about the last contact first.
+  - Help me prepare for a sales call. Ask me who it is with.
+  - Help me answer an objection. Ask me what the customer said.
+features:
+  terminal: false
+  code_execution: false
+connector: gateway
+monthly_budget: 50

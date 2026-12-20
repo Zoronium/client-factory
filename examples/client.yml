@@ -1,0 +1,20 @@
+# Example client definition. Copy to clients/<id>/client.yml (id must match the folder), or use `factory new-client`.
+id: sample
+name: Sample Client
+hermes_version: 1.0.3
+hostname: client-a.example
+auth:
+  provider: dev                  # local checks only; needs FACTORY_ALLOW_DEV_AUTH=1 at start
+  allowed_emails: [owner@example.com]
+ai:
+  connector: openai-compatible
+  model: mock
+  base_url: http://fac-mock:3199/v1   # mock model endpoint on the docker host's network
+  key_ref: SAMPLE_API_KEY             # the NAME of an environment variable, never the key
+  monthly_budget: 50                  # recorded only: enforce at the model gateway
+egress_allow: []
+skills: []
+settings:
+  tone: Plain, friendly and brief.
+  # contact: help@youragency.com     # optional; refused visitors see "Ask <contact> to add you."
+  working_hours: "09:00-18:00 Europe/London"   # recorded only

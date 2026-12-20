@@ -1,0 +1,15 @@
+# Customer support: no terminal, code or browser.
+tone: Polite and concise.
+starters:   # LibreChat companies: the one-click questions on the start screen
+  - Help me answer a customer. Ask me to paste their message first.
+  - A customer is upset. Help me write a calm reply. Ask me what happened.
+  - Summarise a customer's email for a colleague. Ask me to paste it first.
+features:
+  terminal: false
+  code_execution: false
+  browser: false
+custom:
+  company:
+    escalation: ask the customer for an order number
+connector: gateway
+monthly_budget: 50

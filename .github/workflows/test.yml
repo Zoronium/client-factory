@@ -1,0 +1,15 @@
+name: test
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pipx install uv
+      - run: uv run test_gate.py
+      - run: uv run test_factory.py
+      - run: uv run test_admin.py
+      - run: uv run test_invites.py
+      - run: uv run demo.py --check

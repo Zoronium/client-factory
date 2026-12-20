@@ -1,0 +1,5 @@
+data/
+runtime/node_modules/
+runtime/npm-cache/
+__pycache__/
+.env
